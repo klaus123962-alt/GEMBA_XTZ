@@ -900,10 +900,11 @@ video {
       <div>
         <label>Маршрут обхода</label>
         <select id="route">
-          <option>Участок гладкой трубы</option>
-          <option>Участок СВ</option>
-          <option>Участок НСИ</option>
+          <option>Участок гладкой трубы  и СВТ</option>
+          <option> Участок КОРСИС</option>
+          <option>Участок СЕ( сварных ёмкостей)</option>
           <option>Складской комплекс</option>
+		  <option>Участок фитингов</option>
           <option>Транспортный цех</option>
           <option>Участок переработки полимеров</option>
           <option>ОТК и ИЛ</option>
@@ -1471,10 +1472,18 @@ function addRemark() {
                         <div class="meta-field">
                             <label>Ответственный</label>
                             <select id="responsible-${remarkCount}" onchange="toggleCustomInput(this, '${remarkId}'); onFieldChange()">
-                                <option>Пырескин О.Ш.</option>
-                                <option>Сорочан А.В.</option>
-                                <option>Начальник смены</option>
-                                <option>Козуб С.А.</option>
+                                <option>Начальник ЦПТ – Сорочан А.В.</option>
+                                <option>Инженер по подготовке-Калиниченко И.П.</option>
+                                <option>Начальники смен :
+Манидов Л.К. ; Халепа С.И., Айзатуллов И.А., Турин С.Ф., Стрежнев М.С.</option>
+                                <option>Начальник ЦНИ – Шевчук М.В.</option>
+								<option>Инженер по подготовке-Погорельцев А.И.</option>
+								<option>Козуб С.А.</option>
+								<option>Начальник ТС – Васин Д.В</option>
+								<option>Инженер-механик Нилов С.В.</option>
+								<option>Ведущий инженер - Шестаков А.В.</option>
+								<option>Начальники смен :
+Матвеев В.А., Симонов А.А., Канушин В.А., Леванович А.В., Марчуков Е.Ю.</option>
                                 <option value="custom">Другие...</option>
                             </select>
                             <input id="custom-responsible-${remarkId}" placeholder="Введите ФИО" style="display:none;margin-top:6px" onchange="onFieldChange()">
